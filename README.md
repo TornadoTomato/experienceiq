@@ -17,3 +17,12 @@ This release retains the original data and analytics, adds PWA assets and a proj
 
 ## Data expansion (portfolio 0.4.1)
 Duolingo annual facts expanded from SEC filings and notes (2019–2025); historical financial ratios recomputed. Eight annual macro factors are preloaded, with source links. Published annual averages are not daily market prices; the eight remaining comparison factors and candlestick chart require authorized CSV histories. BLS 2025 annual averages exclude October. Other companies retain their original financial archives. No missing facts were estimated.
+
+## 0.4.2 marketing event-study update
+A preloaded Duolingo campaign case displays on every Marketing page, explicitly separate from the selected company. It uses five source-linked return checkpoints, not a redistributed daily series. Returns are measured from February 10, 2025 close; difference is company price return less benchmark price return. February 27 earnings are a confounder. Custom daily comparisons accept two local CSVs or cached data; no network backend required. Other campaign histories are not supplied.
+
+## 0.4.3 two-year financial reporting view
+Financials defaults to the latest two stored annual periods per company. Only metrics and ratios with valid values in both periods are shown in the main tables. An explicit disclosure lists omitted fields; Full history & all fields restores every row and period including N/A. The full historical dataset, source links, ratios, CSV exports, and other analytical models are unchanged. Companies with no statements display a data availability explanation instead of empty tables. This update does not add or independently validate financial facts.
+
+## 0.4.4 consolidated release
+This complete repository combines the PWA, 0.4.1 data, 0.4.2 marketing case and 0.4.3 financial presentation updates. Upload every extracted file and the assets folder into your existing GitHub repository root, including .nojekyll. No earlier patches are needed. Marketing now offers a manual closing-value comparison for companies with historical public reporting and a clearly hypothetical practice example for every selection. Daily event studies still require authorized matching daily price histories. Companies without standalone share prices show an explicit not-applicable message. Pricing default input step fixed. Service-worker cache version updated. No new actual market price observations are claimed.
