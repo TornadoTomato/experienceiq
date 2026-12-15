@@ -13,3 +13,7 @@ Visit the HTTPS site online once and wait for “Offline copy ready” in the fo
 
 ## Review before sharing
 This release retains the original data and analytics, adds PWA assets and a project methodology guide, and does not contain a live backend. Use the guide to explain assumptions and limitations. Verify source data, licensing, functionality, and public deployment before putting the URL on your résumé. No original files were altered.
+
+
+## Data expansion (portfolio 0.4.1)
+Duolingo annual facts expanded from SEC filings and notes (2019–2025); historical financial ratios recomputed. Eight annual macro factors are preloaded, with source links. Published annual averages are not daily market prices; the eight remaining comparison factors and candlestick chart require authorized CSV histories. BLS 2025 annual averages exclude October. Other companies retain their original financial archives. No missing facts were estimated.
